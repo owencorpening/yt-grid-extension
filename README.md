@@ -1,4 +1,11 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/banner/search-grid-readme-1280x320-dark.png">
+  <img src="brand/banner/search-grid-readme-1280x320.png" alt="Search Grid: YouTube™ search results in a grid you can size, with old videos hidden." width="100%">
+</picture>
+
 # Search Grid & Recency Filter for YouTube™
+
+[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/ljghjhddjnnnjmaakpimcbidjckddgdf)](https://chromewebstore.google.com/detail/search-grid-recency-filte/ljghjhddjnnnjmaakpimcbidjckddgdf) [![license](https://img.shields.io/github/license/owencorpening/yt-grid-extension)](LICENSE)
 
 A free Chrome extension that does two things on YouTube:
 
@@ -196,3 +203,7 @@ mistaken for an oversight later.
 
 YouTube is a trademark of Google LLC. This extension is not made,
 endorsed, or sponsored by Google or YouTube.
+
+---
+
+<sub>**AN OAT TOOL** from [Owen's Applied Thinking](https://owensappliedthinking.com/): *Where reasoning meets the real world.*</sub>

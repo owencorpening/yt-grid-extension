@@ -5,6 +5,8 @@
 
 # Search Grid & Recency Filter for YouTube™
 
+[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/ljghjhddjnnnjmaakpimcbidjckddgdf)](https://chromewebstore.google.com/detail/search-grid-recency-filte/ljghjhddjnnnjmaakpimcbidjckddgdf) [![license](https://img.shields.io/github/license/owencorpening/yt-grid-extension)](LICENSE)
+
 A free Chrome extension that does two things on YouTube:
 
 - **Grid view for search results.** Shows search results as a grid of
@@ -201,3 +203,7 @@ mistaken for an oversight later.
 
 YouTube is a trademark of Google LLC. This extension is not made,
 endorsed, or sponsored by Google or YouTube.
+
+---
+
+<sub>**AN OAT TOOL** from [Owen's Applied Thinking](https://owensappliedthinking.com/): *Where reasoning meets the real world.*</sub>

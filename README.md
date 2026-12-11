@@ -30,6 +30,14 @@ asks only for permission to save its own two settings.
 "2 weeks ago"), so it only works with YouTube set to English. Cards with no
 date, such as live streams and Shorts shelves, are always left alone.
 
+## Alternatives
+
+- To narrow one search, YouTube's own Filter button on the results page needs nothing installed.
+- For more search filters and sorting, such as view count or rating, the "YouTube Last Hour, Upload Date, View Count & Rating Filter" extension adds them.
+- To browse one channel's videos as a grid within a date range, ChannelSort does that with your own YouTube API key.
+
+See [docs/competitors.md](docs/competitors.md) for a sourced comparison.
+
 ## Developer install
 
 1. Open `chrome://extensions`.
